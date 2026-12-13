@@ -292,6 +292,155 @@ main {
   color: var(--ink-muted);
 }
 
+/* Experience & Education */
+.exp-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.6rem;
+}
+
+.exp-item {
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.exp-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.exp-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.exp-org-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+}
+
+.exp-org {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.exp-role {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.exp-dates {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.exp-location {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.exp-desc {
+  margin: 0.65rem 0 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.exp-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.exp-highlights li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.exp-highlights li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.66em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+.exp-highlights strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.exp-subdate {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.edu-block {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--border);
+}
+
+.sub-section-title {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ink-muted);
+  margin: 0 0 0.9rem;
+}
+
+.edu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.edu-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.edu-school {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.edu-degree {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
 /* Project list */
 .project-list {
   list-style: none;
@@ -396,11 +545,11 @@ main {
   transition: color var(--transition);
 }
 
-.link-row:first-child {
+.link-list li:first-child .link-row {
   padding-top: 0.2rem;
 }
 
-.link-row:last-child {
+.link-list li:last-child .link-row {
   border-bottom: none;
   padding-bottom: 0;
 }
@@ -485,6 +634,8 @@ main {
     margin-bottom: 3rem;
   }
 
+  .exp-top,
+  .edu-row,
   .project-top {
     flex-direction: column;
     gap: 0.25rem;
