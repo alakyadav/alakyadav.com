@@ -1,0 +1,13 @@
+{
+  "name": "alakyadav-com",
+  "private": true,
+  "description": "Personal static website for alakyadav.com on Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
